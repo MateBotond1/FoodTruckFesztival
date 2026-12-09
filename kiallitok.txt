@@ -1,0 +1,8 @@
+FurgonNev;Kategoria;FoglaltNapok;AlapteruletNm;Aramigeny
+BurgerBázis;HAMBURGER;3;18;true
+ÉdesÁlom;DESSZERT;2;12;false
+TacoKirály;MEXIKOI;4;22;true
+PizzaMester;OLASZ;3;20;true
+KürtösMűhely;DESSZERT;1;10;false
+FüstösGrill;HAMBURGER;4;25;true
+PastaExpress;OLASZ;2;15;false
